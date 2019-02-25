@@ -1,5 +1,3 @@
-# ownerdelete.user.js
-
 Extended room owner and janitor features (This works fully only in Firefox at the moment, the extended context menu isn't functional in Chrome yet)
 
 
