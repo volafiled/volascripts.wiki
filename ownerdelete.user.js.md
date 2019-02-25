@@ -30,8 +30,7 @@ When right-licking on a file, the context menu with 6 extra options will appear:
 Files uploaded by logged users have an extra `green` tag in file bin now. Files uploaded by users
 without an account have `white` tag.
 
-There are also 4 commands you can enter in chat that can perform automatic actions on users. They ***won't*** work
-when you will close your browser:
+There are also 4 commands you can enter in chat that can perform automatic actions on users. Their functionality ***won't*** persist after you close your browser.
 - `/rekt [username]`
 
    This command adds given nick to the blacklist that's saved among browser restarts. After user with given 
