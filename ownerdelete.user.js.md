@@ -5,11 +5,11 @@ Extended room owner and janitor features (This works fully only in Firefox at th
 
 The file icon (download button) is select button now.
 
-You can select multiple files by clicking on one, and than holding Shift key and clicking on the other one.
+You can select multiple files by clicking on one, holding Shift key and clicking on another.
 
 There is Delete button next to Upload button that will delete all selected files when clicked.
 
-When right-licking on a file, the context menu with 6 extra options will appear:
+When right-clicking on a file, the context menu with 6 extra options will appear:
 - Select all files from 'user' 
 
    Selects All files from the given user
